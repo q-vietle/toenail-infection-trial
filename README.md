@@ -53,5 +53,3 @@ Rscript tests/test_marginal_prob.R
 ```
 
 [Models](outputs/tables/repeated_models.csv) · [Month 12](outputs/tables/month12.csv) · [Every number on this page](outputs/readme_numbers.csv) · [Data source](SOURCES.md)
-
-This analysis was part of [assessment-scoring](https://github.com/q-vietle/assessment-scoring) until December 26, 2026. Its earlier commits are there.
