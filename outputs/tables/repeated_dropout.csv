@@ -1,0 +1,2 @@
+"patients","visits","attended_visit_7","random_intercept_sd","dropout_odds_ratio_if_infected","low","high","never_moderate_or_severe","moderate_or_severe_at_start","gee_interaction_p","glmm_interaction_p"
+294,1908,264,4.00046042850316,0.712477697358543,0.261419092345854,1.94180334985538,163,109,0.150861868379254,0.0442477590998346

@@ -1,0 +1,160 @@
+"table","row","number","value"
+"repeated_models","model=GEE, population average, term=(Intercept)","estimate",-0.581922602453885
+"repeated_models","model=GEE, population average, term=time","estimate",-0.171280029337416
+"repeated_models","model=GEE, population average, term=new","estimate",0.00718036620051681
+"repeated_models","model=GEE, population average, term=time:new","estimate",-0.0777331515898989
+"repeated_models","model=GLMM, one patient, term=(Intercept)","estimate",-1.61464307458817
+"repeated_models","model=GLMM, one patient, term=time","estimate",-0.390833167465422
+"repeated_models","model=GLMM, one patient, term=new","estimate",-0.160038850787683
+"repeated_models","model=GLMM, one patient, term=time:new","estimate",-0.136750647149879
+"repeated_models","model=GEE, population average, term=(Intercept)","se",0.172055003905327
+"repeated_models","model=GEE, population average, term=time","se",0.0300001008099922
+"repeated_models","model=GEE, population average, term=new","se",0.259486602577747
+"repeated_models","model=GEE, population average, term=time:new","se",0.054113111737471
+"repeated_models","model=GLMM, one patient, term=(Intercept)","se",0.432792757310931
+"repeated_models","model=GLMM, one patient, term=time","se",0.0443539384232303
+"repeated_models","model=GLMM, one patient, term=new","se",0.582740982623892
+"repeated_models","model=GLMM, one patient, term=time:new","se",0.067976433198771
+"repeated_models","model=GEE, population average, term=(Intercept)","odds_ratio",0.558822938733279
+"repeated_models","model=GEE, population average, term=time","odds_ratio",0.842585591747285
+"repeated_models","model=GEE, population average, term=new","odds_ratio",1.0072062068413
+"repeated_models","model=GEE, population average, term=time:new","odds_ratio",0.92521128476556
+"repeated_models","model=GLMM, one patient, term=(Intercept)","odds_ratio",0.198961672245696
+"repeated_models","model=GLMM, one patient, term=time","odds_ratio",0.67649300766846
+"repeated_models","model=GLMM, one patient, term=new","odds_ratio",0.852110683151888
+"repeated_models","model=GLMM, one patient, term=time:new","odds_ratio",0.872187681503647
+"repeated_models","model=GEE, population average, term=(Intercept)","low",0.398857762700316
+"repeated_models","model=GEE, population average, term=time","low",0.794469862072479
+"repeated_models","model=GEE, population average, term=new","low",0.605674010057454
+"repeated_models","model=GEE, population average, term=time:new","low",0.832106492469278
+"repeated_models","model=GLMM, one patient, term=(Intercept)","low",0.085186110654981
+"repeated_models","model=GLMM, one patient, term=time","low",0.620166749203796
+"repeated_models","model=GLMM, one patient, term=new","low",0.271929842829334
+"repeated_models","model=GLMM, one patient, term=time:new","low",0.763391360232394
+"repeated_models","model=GEE, population average, term=(Intercept)","high",0.782943460195695
+"repeated_models","model=GEE, population average, term=time","high",0.893615369585102
+"repeated_models","model=GEE, population average, term=new","high",1.6749345790872
+"repeated_models","model=GEE, population average, term=time:new","high",1.02873361667604
+"repeated_models","model=GLMM, one patient, term=(Intercept)","high",0.464697199090746
+"repeated_models","model=GLMM, one patient, term=time","high",0.737935063451669
+"repeated_models","model=GLMM, one patient, term=new","high",2.67014686136263
+"repeated_models","model=GLMM, one patient, term=time:new","high",0.996489338751659
+"repeated_models","model=GEE, population average, term=(Intercept)","ratio_to_gee",1
+"repeated_models","model=GEE, population average, term=time","ratio_to_gee",1
+"repeated_models","model=GEE, population average, term=new","ratio_to_gee",1
+"repeated_models","model=GEE, population average, term=time:new","ratio_to_gee",1
+"repeated_models","model=GLMM, one patient, term=(Intercept)","ratio_to_gee",2.77466980622414
+"repeated_models","model=GLMM, one patient, term=time","ratio_to_gee",2.28183734541224
+"repeated_models","model=GLMM, one patient, term=new","ratio_to_gee",-22.2883967639651
+"repeated_models","model=GLMM, one patient, term=time:new","ratio_to_gee",1.75923199243667
+"repeated_predictions","time=0, new=0","gee",0.358490322953155
+"repeated_predictions","time=1, new=0","gee",0.320123864205945
+"repeated_predictions","time=2, new=0","gee",0.284045402330611
+"repeated_predictions","time=3, new=0","gee",0.250534680207
+"repeated_predictions","time=6, new=0","gee",0.166643769863314
+"repeated_predictions","time=9, new=0","gee",0.106839091691571
+"repeated_predictions","time=12, new=0","gee",0.0667771571559077
+"repeated_predictions","time=0, new=1","gee",0.360143300225137
+"repeated_predictions","time=1, new=1","gee",0.304967071057945
+"repeated_predictions","time=2, new=1","gee",0.25487693001025
+"repeated_predictions","time=3, new=1","gee",0.210522004621901
+"repeated_predictions","time=6, new=1","gee",0.112164361830771
+"repeated_predictions","time=9, new=1","gee",0.0564730782646325
+"repeated_predictions","time=12, new=1","gee",0.0275745435967341
+"repeated_predictions","time=0, new=0","glmm_typical_patient",0.165944981271198
+"repeated_predictions","time=1, new=0","glmm_typical_patient",0.118629149676974
+"repeated_predictions","time=2, new=0","glmm_typical_patient",0.0834545557426705
+"repeated_predictions","time=3, new=0","glmm_typical_patient",0.0580229342754283
+"repeated_predictions","time=6, new=0","glmm_typical_patient",0.0187130812835011
+"repeated_predictions","time=9, new=0","glmm_typical_patient",0.00586925173936063
+"repeated_predictions","time=12, new=0","glmm_typical_patient",0.00182446731297764
+"repeated_predictions","time=0, new=1","glmm_typical_patient",0.144961051541028
+"repeated_predictions","time=1, new=1","glmm_typical_patient",0.0909354871675466
+"repeated_predictions","time=2, new=1","glmm_typical_patient",0.0557323147724641
+"repeated_predictions","time=3, new=1","glmm_typical_patient",0.0336525905233318
+"repeated_predictions","time=6, new=1","glmm_typical_patient",0.00710247029924524
+"repeated_predictions","time=9, new=1","glmm_typical_patient",0.00146719256073799
+"repeated_predictions","time=12, new=1","glmm_typical_patient",0.00030172653235651
+"repeated_predictions","time=0, new=0","glmm_averaged",0.356079212018715
+"repeated_predictions","time=1, new=0","glmm_averaged",0.323394330993748
+"repeated_predictions","time=2, new=0","glmm_averaged",0.292027419867243
+"repeated_predictions","time=3, new=0","glmm_averaged",0.262165264250533
+"repeated_predictions","time=6, new=0","glmm_averaged",0.182975152077011
+"repeated_predictions","time=9, new=0","glmm_averaged",0.120796570837343
+"repeated_predictions","time=12, new=0","glmm_averaged",0.0753146076896073
+"repeated_predictions","time=0, new=1","glmm_averaged",0.342549264527394
+"repeated_predictions","time=1, new=1","glmm_averaged",0.299444093775562
+"repeated_predictions","time=2, new=1","glmm_averaged",0.259000265892134
+"repeated_predictions","time=3, new=1","glmm_averaged",0.221601858501942
+"repeated_predictions","time=6, new=1","glmm_averaged",0.129796780305058
+"repeated_predictions","time=9, new=1","glmm_averaged",0.0685327042262103
+"repeated_predictions","time=12, new=1","glmm_averaged",0.0325382020538434
+"repeated_by_arm","visit=1, new=0","patients",146
+"repeated_by_arm","visit=2, new=0","patients",141
+"repeated_by_arm","visit=3, new=0","patients",138
+"repeated_by_arm","visit=4, new=0","patients",132
+"repeated_by_arm","visit=5, new=0","patients",130
+"repeated_by_arm","visit=6, new=0","patients",117
+"repeated_by_arm","visit=7, new=0","patients",133
+"repeated_by_arm","visit=1, new=1","patients",148
+"repeated_by_arm","visit=2, new=1","patients",147
+"repeated_by_arm","visit=3, new=1","patients",145
+"repeated_by_arm","visit=4, new=1","patients",140
+"repeated_by_arm","visit=5, new=1","patients",133
+"repeated_by_arm","visit=6, new=1","patients",127
+"repeated_by_arm","visit=7, new=1","patients",131
+"repeated_by_arm","visit=1, new=0","share",0.36986301369863
+"repeated_by_arm","visit=2, new=0","share",0.347517730496454
+"repeated_by_arm","visit=3, new=0","share",0.318840579710145
+"repeated_by_arm","visit=4, new=0","share",0.21969696969697
+"repeated_by_arm","visit=5, new=0","share",0.107692307692308
+"repeated_by_arm","visit=6, new=0","share",0.0854700854700855
+"repeated_by_arm","visit=7, new=0","share",0.105263157894737
+"repeated_by_arm","visit=1, new=1","share",0.371621621621622
+"repeated_by_arm","visit=2, new=1","share",0.326530612244898
+"repeated_by_arm","visit=3, new=1","share",0.275862068965517
+"repeated_by_arm","visit=4, new=1","share",0.207142857142857
+"repeated_by_arm","visit=5, new=1","share",0.0601503759398496
+"repeated_by_arm","visit=6, new=1","share",0.062992125984252
+"repeated_by_arm","visit=7, new=1","share",0.0458015267175573
+"repeated_by_arm","visit=1, new=0","share_if_moderate_or_severe_at_start",1
+"repeated_by_arm","visit=2, new=0","share_if_moderate_or_severe_at_start",0.903846153846154
+"repeated_by_arm","visit=3, new=0","share_if_moderate_or_severe_at_start",0.711538461538462
+"repeated_by_arm","visit=4, new=0","share_if_moderate_or_severe_at_start",0.489795918367347
+"repeated_by_arm","visit=5, new=0","share_if_moderate_or_severe_at_start",0.282608695652174
+"repeated_by_arm","visit=6, new=0","share_if_moderate_or_severe_at_start",0.186046511627907
+"repeated_by_arm","visit=7, new=0","share_if_moderate_or_severe_at_start",0.176470588235294
+"repeated_by_arm","visit=1, new=1","share_if_moderate_or_severe_at_start",1
+"repeated_by_arm","visit=2, new=1","share_if_moderate_or_severe_at_start",0.836363636363636
+"repeated_by_arm","visit=3, new=1","share_if_moderate_or_severe_at_start",0.685185185185185
+"repeated_by_arm","visit=4, new=1","share_if_moderate_or_severe_at_start",0.480769230769231
+"repeated_by_arm","visit=5, new=1","share_if_moderate_or_severe_at_start",0.127659574468085
+"repeated_by_arm","visit=6, new=1","share_if_moderate_or_severe_at_start",0.102040816326531
+"repeated_by_arm","visit=7, new=1","share_if_moderate_or_severe_at_start",0.0612244897959184
+"repeated_dropout","","patients",294
+"repeated_dropout","","visits",1908
+"repeated_dropout","","attended_visit_7",264
+"repeated_dropout","","random_intercept_sd",4.00046042850316
+"repeated_dropout","","dropout_odds_ratio_if_infected",0.712477697358543
+"repeated_dropout","","low",0.261419092345854
+"repeated_dropout","","high",1.94180334985538
+"repeated_dropout","","never_moderate_or_severe",163
+"repeated_dropout","","moderate_or_severe_at_start",109
+"repeated_dropout","","gee_interaction_p",0.150861868379254
+"repeated_dropout","","glmm_interaction_p",0.0442477590998346
+"month12","analysis=observed at the last scheduled visit","terbinafine",3
+"month12","analysis=last observation carried forward","terbinafine",5
+"month12","analysis=observed at the last scheduled visit","terbinafine_n",49
+"month12","analysis=last observation carried forward","terbinafine_n",55
+"month12","analysis=observed at the last scheduled visit","itraconazole",9
+"month12","analysis=last observation carried forward","itraconazole",12
+"month12","analysis=observed at the last scheduled visit","itraconazole_n",51
+"month12","analysis=last observation carried forward","itraconazole_n",54
+"month12","analysis=observed at the last scheduled visit","difference",-0.115246098439376
+"month12","analysis=last observation carried forward","difference",-0.131313131313131
+"month12","analysis=observed at the last scheduled visit","low",-0.247566306178281
+"month12","analysis=last observation carried forward","low",-0.268491873936489
+"month12","analysis=observed at the last scheduled visit","high",0.0164046786741965
+"month12","analysis=last observation carried forward","high",0.00705293953850686
+"month12","analysis=observed at the last scheduled visit","fisher_p",0.1222467293067
+"month12","analysis=last observation carried forward","fisher_p",0.0691274847633676
