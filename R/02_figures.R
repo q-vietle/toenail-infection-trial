@@ -1,4 +1,4 @@
-# Draws the figures of README.md and writes their numbers to outputs/readme_numbers.csv.
+# Draws the figures of README.md and writes the numbers it quotes to outputs/readme_numbers.csv.
 # Reads the tables written by R/01_analysis.R.
 library(ggplot2)
 read <- function(name) read.csv(file.path("outputs", "tables", paste0(name, ".csv")))
@@ -25,7 +25,7 @@ d$row <- match(d$id, as.integer(rownames(wide))[rank])
 d$row <- ave(d$row, d$arm, d$visit * 0, FUN = function(r) match(r, sort(unique(r))))
 save(ggplot(d, aes(factor(visit), row, fill = ifelse(bad, "Moderate or severe", "None or mild"))) + geom_tile(width = 0.94, height = 1) +
        facet_wrap(~arm) + scale_y_reverse(expand = c(0, 0)) + scale_fill_manual(values = c("Moderate or severe" = orange, "None or mild" = "#dbe7f6")) +
-       labs(title = "Infection at each visit, one row per patient", x = "Visit (white: no visit)", y = "Patients") +
+       labs(title = "Nail separation at each visit, one row per patient", x = "Visit (white: no visit)", y = "Patients") +
        theme(axis.text.y = element_blank(), axis.line.x = element_blank()), "patients-1", 4.6)
 
 # Observed shares and the GEE fit
@@ -34,19 +34,34 @@ fit <- read("repeated_predictions"); fit$arm <- arms[as.character(fit$new)]
 save(ggplot(arm, aes(month, 100 * share, colour = arm)) + geom_line(data = fit, aes(time, 100 * gee), linetype = "dashed", linewidth = 0.8) +
        geom_line(linewidth = 1) + geom_point(size = 3) + scale_colour_manual(values = arm_colours) + scale_x_continuous(breaks = months) +
        scale_y_continuous(limits = c(0, 42), expand = c(0, 0)) +
-       labs(title = "Observed share (solid) and GEE fit (dashed)", x = "Month", y = "Moderate or severe (%)"), "months-1", 3.6)
+       labs(title = "Observed share (solid) and straight-line GEE fit (dashed)", x = "Scheduled month", y = "Moderate or severe (%)"), "months-1", 3.6)
 
-# Patients with a moderate or severe infection at the first visit
+# Patients with moderate or severe separation at the first visit
 save(ggplot(arm, aes(month, 100 * share_if_moderate_or_severe_at_start, colour = arm)) + geom_line(linewidth = 1) + geom_point(size = 3) +
        scale_colour_manual(values = arm_colours) + scale_x_continuous(breaks = months) + scale_y_continuous(limits = c(0, 105), expand = c(0, 0)) +
-       labs(title = "Patients with a moderate or severe infection at the start", x = "Month", y = "Still moderate or severe (%)"), "started-1", 3.6)
+       labs(title = "Patients with moderate or severe separation at the start", x = "Scheduled month", y = "Still moderate or severe (%)"), "started-1", 3.6)
 
-# Numbers: every column of the tables behind the page, one per row, with the table it comes from.
-tables <- c("repeated_models", "repeated_predictions", "repeated_by_arm", "repeated_dropout", "month12")
-numbers <- do.call(rbind, lapply(tables, function(name) {
-  x <- read(name)
-  is_key <- !vapply(x, is.numeric, logical(1)) | names(x) %in% c("time", "new", "visit")
-  key <- if (any(is_key)) do.call(paste, c(lapply(names(x)[is_key], function(k) paste0(k, "=", x[[k]])), sep = ", ")) else rep("", nrow(x))
-  do.call(rbind, lapply(names(x)[!is_key], function(k) data.frame(table = name, row = key, number = k, value = x[[k]])))
-}))
+# Numbers quoted in README.md, with the table each one comes from.
+last <- read("last_visit"); tests <- read("trend_tests"); models <- read("repeated_models"); info <- read("patients")
+rows <- list()
+note <- function(name, value, low = NA, high = NA, source) rows[[length(rows) + 1L]] <<- data.frame(name, value, low, high, source)
+for (k in names(info)[!grepl("dropout", names(info))]) note(gsub("_", " ", k), info[[k]], source = "patients")
+note("odds ratio of not returning, moderate or severe against none or mild", info$dropout_odds_ratio, info$dropout_low, info$dropout_high, "patients")
+for (i in seq_len(nrow(last))) with(last[i, ], {
+  who <- paste0(patients, ", ", analysis)
+  note(paste0("share on terbinafine, %: ", who), 100 * terbinafine / terbinafine_n, source = "last_visit")
+  note(paste0("share on itraconazole, %: ", who), 100 * itraconazole / itraconazole_n, source = "last_visit")
+  note(paste0("difference, points: ", who), 100 * difference, 100 * low, 100 * high, "last_visit")
+  note(paste0("Fisher p: ", who), fisher_p, source = "last_visit")
+})
+line <- models[models$trend == "straight line", ]
+for (i in which(line$term %in% c("time", "time:new"))) note(paste0(ifelse(line$term[i] == "time", "monthly odds ratio on itraconazole: ",
+  "ratio of monthly odds ratios, terbinafine to itraconazole: "), line$model[i]), line$odds_ratio[i], line$low[i], line$high[i], "repeated_models")
+for (i in seq_len(nrow(tests))) note(paste0("p for a different trend: ", tests$model[i], ", ", tests$trend[i]), tests$p[i], source = "trend_tests")
+note("drop in AIC when the slope may change", tests$aic[2] - tests$aic[4], source = "trend_tests")
+six <- fit[fit$time == 6 & fit$new == 0, ]
+note("month 6 on itraconazole, random intercept averaged over patients, %", 100 * six$glmm_averaged, source = "repeated_predictions")
+note("month 6 on itraconazole, GEE, %", 100 * six$gee, source = "repeated_predictions")
+numbers <- do.call(rbind, rows)
+numbers[2:4] <- lapply(numbers[2:4], signif, 5)
 write.csv(numbers, "outputs/readme_numbers.csv", row.names = FALSE)

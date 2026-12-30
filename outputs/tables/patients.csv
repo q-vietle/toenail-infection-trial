@@ -1,0 +1,2 @@
+"patients","visits","seen_at_last_visit","last_visit_month_min","last_visit_month_median","last_visit_month_max","never_moderate_or_severe","moderate_or_severe_at_start","random_intercept_sd","dropout_odds_ratio","dropout_low","dropout_high"
+294,1908,264,10.5,12.19643,18.5,163,109,4.0004597748524,0.712477697358543,0.261419092345854,1.94180334985538

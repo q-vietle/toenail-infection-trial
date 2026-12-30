@@ -1,0 +1,5 @@
+"model","trend","df","chi_square","p","aic"
+"GEE","straight line",1,2.0635158758083,0.150861736950039,NA
+"Random intercept","straight line",1,4.16817387517153,0.0411901721980278,1260.83156555046
+"GEE","slope changes at month 6",2,1.87864087184465,0.390893382221006,NA
+"Random intercept","slope changes at month 6",2,3.16880110069246,0.205070685830739,1238.72167998837
